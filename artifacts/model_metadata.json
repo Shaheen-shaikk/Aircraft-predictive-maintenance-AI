@@ -1,0 +1,49 @@
+{
+  "model": "XGBRegressor (tuned)",
+  "dataset": "NASA C-MAPSS FD001",
+  "trained_at": "2026-11-29T05:14:16",
+  "rul_cap": 125,
+  "risk_thresholds": {
+    "CRITICAL": 20,
+    "HIGH": 50,
+    "MEDIUM": 80
+  },
+  "features": [
+    "s2",
+    "s3",
+    "s4",
+    "s7",
+    "s8",
+    "s9",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s17",
+    "s20",
+    "s21"
+  ],
+  "best_params": {
+    "subsample": 0.8,
+    "reg_lambda": 10,
+    "n_estimators": 500,
+    "min_child_weight": 3,
+    "max_depth": 5,
+    "learning_rate": 0.01,
+    "colsample_bytree": 0.6
+  },
+  "metrics": {
+    "validation": {
+      "MAE": 12.352948188781738,
+      "RMSE": 16.82444775427497,
+      "R2": 0.8373390436172485
+    },
+    "test": {
+      "MAE": 11.8590726852417,
+      "RMSE": 16.998720906326213,
+      "R2": 0.8200620412826538,
+      "NASA_score": 882.7433712445026
+    }
+  }
+}

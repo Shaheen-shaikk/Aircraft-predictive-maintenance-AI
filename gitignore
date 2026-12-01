@@ -1,0 +1,16 @@
+# Raw dataset (download it yourself, see data/README.md)
+data/*
+!data/README.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Gradio / editor / OS
+.gradio/
+.vscode/
+.DS_Store
+Thumbs.db

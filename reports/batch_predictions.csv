@@ -1,0 +1,101 @@
+unit,predicted_rul,risk,recommendation
+1,118.9,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+2,115.4,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+3,63.7,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+4,94.7,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+5,105.6,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+6,105.4,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+7,101.5,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+8,99.0,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+9,100.9,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+10,105.1,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+11,68.3,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+12,89.7,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+13,94.3,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+14,108.6,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+15,119.2,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+16,112.0,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+17,52.3,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+18,65.9,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+19,109.7,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+20,23.6,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+21,67.8,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+22,114.2,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+23,120.8,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+24,27.0,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+25,118.2,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+26,108.7,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+27,118.4,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+28,99.4,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+29,102.3,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+30,99.5,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+31,20.1,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+32,50.9,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+33,97.9,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+34,7.1,CRITICAL,Imminent failure risk. Prioritise immediate inspection / removal from service per maintenance procedures.
+35,7.0,CRITICAL,Imminent failure risk. Prioritise immediate inspection / removal from service per maintenance procedures.
+36,23.3,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+37,61.4,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+38,46.6,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+39,118.5,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+40,28.8,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+41,67.6,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+42,17.8,CRITICAL,Imminent failure risk. Prioritise immediate inspection / removal from service per maintenance procedures.
+43,66.8,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+44,106.6,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+45,76.5,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+46,46.9,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+47,115.5,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+48,103.2,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+49,11.9,CRITICAL,Imminent failure risk. Prioritise immediate inspection / removal from service per maintenance procedures.
+50,104.6,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+51,114.1,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+52,29.9,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+53,32.0,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+54,121.4,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+55,113.5,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+56,14.2,CRITICAL,Imminent failure risk. Prioritise immediate inspection / removal from service per maintenance procedures.
+57,99.9,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+58,49.6,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+59,118.8,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+60,108.1,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+61,42.7,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+62,51.9,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+63,65.6,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+64,49.4,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+65,120.9,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+66,14.6,CRITICAL,Imminent failure risk. Prioritise immediate inspection / removal from service per maintenance procedures.
+67,114.2,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+68,14.5,CRITICAL,Imminent failure risk. Prioritise immediate inspection / removal from service per maintenance procedures.
+69,116.2,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+70,108.0,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+71,108.8,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+72,73.3,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+73,119.4,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+74,99.2,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+75,118.1,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+76,14.5,CRITICAL,Imminent failure risk. Prioritise immediate inspection / removal from service per maintenance procedures.
+77,36.2,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+78,122.5,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+79,113.2,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+80,82.1,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+81,6.9,CRITICAL,Imminent failure risk. Prioritise immediate inspection / removal from service per maintenance procedures.
+82,9.2,CRITICAL,Imminent failure risk. Prioritise immediate inspection / removal from service per maintenance procedures.
+83,108.4,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+84,53.4,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+85,112.5,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+86,82.6,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+87,113.3,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+88,117.2,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+89,106.8,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+90,37.8,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+91,31.5,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+92,24.1,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+93,46.1,HIGH,Significant degradation. Plan maintenance soon and increase monitoring frequency.
+94,51.5,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+95,115.6,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+96,122.3,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+97,79.7,MEDIUM,Early degradation. Schedule a detailed inspection at the next planned maintenance window.
+98,86.8,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+99,121.7,LOW,Normal operation. Continue routine monitoring and scheduled inspections.
+100,16.0,CRITICAL,Imminent failure risk. Prioritise immediate inspection / removal from service per maintenance procedures.
